@@ -1,0 +1,1 @@
+![USSR](http://steamcommunity-a.akamaihd.net/economy/image/U8721VM9p9C2v1o6cKJ4qEnGqnE7IoTQgZI-VTdwyTBeimAcIoxXpgK8bPeslY9pPJIvB5IWW2-452kaM8heLSRgleGBorFNwO94a6Mp1OOqD1smvrZDAjPmHhaE32WQceisk1VnNpApIE3xk84YvYtQXZ95SOLHFQ8Sog)Welcome to the Tom wiki!
